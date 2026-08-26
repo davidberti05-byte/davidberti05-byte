@@ -1,4 +1,6 @@
-## Hi there 👋
+![Alt Text](assets/1.jpg)
+
+
 
 <!--
 **davidberti05-byte/davidberti05-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
